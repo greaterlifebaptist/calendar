@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T01:51:14.875Z",
+  "generated": "2026-12-01T19:07:11.365Z",
   "timezone": "America/New_York",
   "feeds": {
     "base": "https://calendars.greaterlifebaptistchurch.com/feeds/",
@@ -31,45 +31,6 @@
     }
   ],
   "events": [
-    {
-      "uid": "1n6g9up6k4n57j8066um1odmfd@google.com",
-      "ministry": "mens",
-      "type": "routine",
-      "title": "Man Church Service",
-      "start": "2026-11-01T17:00:00",
-      "end": "2026-11-01T18:00:00",
-      "location": "Greater Life Baptist Church, 305 Old Grey Rock Rd, Midland, GA 31820, USA",
-      "notes": "Join us for Men's Fellowship"
-    },
-    {
-      "uid": "5hi215vvkdrmtu2fji31u6mkpj@google.com",
-      "ministry": "womens",
-      "type": "routine",
-      "title": "Soul Sisters Service",
-      "start": "2026-11-01T17:00:00",
-      "end": "2026-11-01T18:00:00",
-      "location": "Greater Life Baptist Church, 305 Old Grey Rock Rd, Midland, GA 31820, USA",
-      "notes": "Join us for Women's Fellowship"
-    },
-    {
-      "uid": "luei4ph7q3ogm0fi987mc9o3ls@google.com",
-      "ministry": "youth",
-      "type": "event",
-      "title": "Youth & Children's Ministry Pumpkin Bash",
-      "start": "2026-11-14T14:00:00",
-      "end": "2026-11-14T16:00:00",
-      "location": "Church",
-      "notes": "Pumpkin smashing, launching, and more! Come hang out to play games and have a good time! The Children's ministry will be joining us for this event!",
-      "contact": "Spencer Welch"
-    },
-    {
-      "uid": "eh80gr4f95rklhup45v3kar4nk@google.com",
-      "ministry": "church",
-      "type": "event",
-      "title": "No Service - Thanksgiving",
-      "start": "2026-11-26T19:00:00",
-      "end": "2026-11-26T20:00:00"
-    },
     {
       "uid": "j1bj9g3h4j7n5que5abmdvpp20@google.com",
       "ministry": "youth",
