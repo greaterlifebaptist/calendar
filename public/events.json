@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T19:07:11.365Z",
+  "generated": "2026-12-04T18:59:19.878Z",
   "timezone": "America/New_York",
   "feeds": {
     "base": "https://calendars.greaterlifebaptistchurch.com/feeds/",
@@ -9,6 +9,11 @@
   },
   "signup": "https://script.google.com/macros/s/AKfycbyNowdqhkq7HxBtKSI3Sxk12e5MBs8N2kmxBPCBsVwlyfGSkwLrMx77FgkBRtPsobEO/exec",
   "ministries": [
+    {
+      "id": "church",
+      "name": "Church-wide",
+      "color": "#1B5E45"
+    },
     {
       "id": "youth",
       "name": "Greater Generation",
@@ -93,6 +98,24 @@
       "location": "Fellowship Hall",
       "notes": "Youth Lock-In/Out, Scavenger Hunt, Stars and Strikes, Overnight event",
       "contact": "Spencer Welch"
+    },
+    {
+      "uid": "j4kks815b1ofoci926rqj8du24@google.com",
+      "ministry": "church",
+      "type": "event",
+      "title": "Christmas Service",
+      "start": "2026-12-20T11:00:00",
+      "end": "2026-12-20T12:15:00",
+      "notes": "Invite someone to attend!"
+    },
+    {
+      "uid": "lir4tlnjsv6pj1tt3g6oujjmns@google.com",
+      "ministry": "church",
+      "type": "event",
+      "title": "Christmas Eve Service",
+      "start": "2026-12-24T17:00:00",
+      "end": "2026-12-24T18:00:00",
+      "notes": "Special singing, come ready to worship!"
     },
     {
       "uid": "1n6g9up6k4n57j8066um1odmfd@google.com",
