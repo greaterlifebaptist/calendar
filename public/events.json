@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T01:45:06.034Z",
+  "generated": "2026-12-10T17:58:58.185Z",
   "timezone": "America/New_York",
   "feeds": {
     "base": "https://calendars.greaterlifebaptistchurch.com/feeds/",
@@ -93,7 +93,7 @@
       "ministry": "youth",
       "type": "event",
       "title": "Youth Lock-In",
-      "start": "2026-12-18T18:30:00",
+      "start": "2026-12-18T17:30:00",
       "end": "2026-12-19T07:00:00",
       "location": "Fellowship Hall",
       "notes": "Youth Lock-In/Out, Scavenger Hunt, Stars and Strikes, Overnight event",
